@@ -1,0 +1,12 @@
+sample_fps: 3
+kill_cooldown_sec: 6.0
+minimap_tracker:
+  model_path: models/minimap_yolov8n.pt
+  conf_threshold: 0.45
+  iou_threshold: 0.45
+rois:
+  minimap: [0, 0, 440, 440]
+  killfeed: [1260, 75, 1920, 410]
+  round_timer: [906, 10, 1014, 66]
+  score_left: [820, 10, 882, 66]
+  score_right: [1038, 10, 1100, 66]
